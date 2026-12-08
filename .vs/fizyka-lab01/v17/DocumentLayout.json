@@ -14,12 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -36,7 +32,7 @@
               "RelativeDocumentMoniker": "fizyka-lab01.cpp",
               "ToolTip": "C:\\Users\\annaz\\source\\repos\\fizyka-lab01\\fizyka-lab01.cpp",
               "RelativeToolTip": "fizyka-lab01.cpp",
-              "ViewState": "AQIAAIQAAAAAAAAAAAAmwKAAAAABAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-10-27T17:41:09.96Z",
               "EditorCaption": ""
